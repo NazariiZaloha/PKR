@@ -1,0 +1,3 @@
+﻿  PKR_Lab_3.6.cpp
+D:\ПКР\PKR_Lab_3.6\PKR_Lab_3.6\PKR_Lab_3.6.cpp(113,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  PKR_Lab_3.6.vcxproj -> D:\ПКР\PKR_Lab_3.6\x64\Debug\PKR_Lab_3.6.exe
